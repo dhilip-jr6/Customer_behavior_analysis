@@ -138,3 +138,9 @@ Review the final report and PPT created using Gamma
 📌 Conclusion
 
 This project showcases practical skills in data analysis, SQL, visualization, and reporting, making it suitable for entry-level to mid-level data analytics roles. It reflects a real-world analytics workflow commonly used in business environments.
+
+👨‍💻 Author
+
+Dhilip Kumar J.R
+Aspiring Data analyst
+
